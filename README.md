@@ -1,21 +1,23 @@
-# 🌳 Sistema de Logística e Vendas - Madeireira Daiana
+Sistema de Logística: Madeireira Daiana
+Por que este projeto existe?
+Este não é apenas mais um trabalho da faculdade de Ciência da Computação. Ele representa um degrau importante na minha transição de carreira: o momento em que aprendi a "organizar a casa" dentro do código.
 
-Este projeto é um sistema de automação para venda e logística de madeiras, desenvolvido para consolidar conceitos de **Programação Modular** em Python. 
+Se no meu projeto anterior (Pizzaria) eu foquei em fazer o sistema funcionar, aqui na Madeireira o meu desafio foi a organização e a segurança.
 
-## 🚀 Evolução Técnica
-Diferente de sistemas de fluxo simples, este projeto foi estruturado utilizando **Funções (`def`)**, o que permite maior organização, reaproveitamento de código e facilidade de manutenção.
+O que eu trouxe na bagagem:
+Como profissional de RH e ex-empreendedora, eu sei que processos bagunçados geram erros. Por isso, apliquei Modularização (funções) e Tratamento de Erros.
 
-### Principais Funcionalidades:
-- **Seleção de Material:** Identificação de tipos de madeira (PIN, PER, MOG, IPE, IMB) com valores unitários específicos.
-- **Cálculo de Volume com Desconto:** Sistema de descontos progressivos baseado na quantidade de toras (até 10% de desconto).
-- **Módulo de Logística:** Integração de três modalidades de transporte (Rodoviário, Ferroviário e Hidroviário) com taxas fixas de serviço.
-- **Tratamento de Erros (`Try/Except`):** O sistema é "blindado" contra entradas inválidas, garantindo que o programa não pare de funcionar caso o utilizador digite algo incorreto.
+Cada um no seu quadrado: Usei funções (def) para separar o cálculo da madeira, da logística e dos descontos. Se o valor do transporte mudar amanhã, o código é fácil de atualizar.
 
-## 🛠️ Conceitos Aplicados
-- **Modularização:** Divisão do código em funções específicas para cada parte do negócio.
-- **Lógica Matemática:** Cálculos de descontos e somatórios de taxas logísticas.
-- **Validação de Dados:** Uso de blocos `try/except` para garantir a integridade das entradas numéricas.
-- **Interface Amigável:** Resumo final detalhado com todos os custos discriminados.
+"Blindagem" contra erros: Adicionei blocos de segurança (try/except) para que o sistema não "quebre" se alguém digitar uma letra onde deveria ser um número.
 
----
-**Desenvolvido por Daiana Morais Fideles** *Estudante de Ciência da Computação | Unindo a visão de RH e Gestão à Engenharia de Software.*
+Visão de Negócio: Implementei uma lógica de descontos progressivos — quanto mais o cliente compra, mais ele ganha. É a tecnologia ajudando nas vendas!
+
+O que você vai encontrar no código:
+Funções específicas: Organização clara de responsabilidades.
+
+Logística integrada: Cálculos para fretes rodoviários, ferroviários e hidroviários.
+
+Interface amigável: Um resumo final que explica exatamente o que está sendo cobrado (transparência é tudo!).
+
+Sobre mim: Sou a Daiana, e estou transformando anos de experiência com pessoas e gestão em soluções lógicas e eficientes.
